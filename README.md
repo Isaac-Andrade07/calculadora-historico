@@ -1,12 +1,12 @@
-# 🧮 Calculadora com Histórico
+# Calculadora com Histórico
 
 ![Testes](https://github.com/Isaac-Andrade07/calculadora-historico/actions/workflows/testes.yml/badge.svg)
 
 Calculadora científica feita com HTML, CSS e JavaScript puro, com **histórico de cálculos separado por usuário**.
 
-🔗 **Acesse online:** https://isaac-andrade07.github.io/calculadora-historico/
+**Acesse online:** https://isaac-andrade07.github.io/calculadora-historico/
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Operações básicas, porcentagem, potência, raiz quadrada e parênteses
 - Modo científico que pode ser ligado e desligado
@@ -20,7 +20,7 @@ Calculadora científica feita com HTML, CSS e JavaScript puro, com **histórico 
 - Exportação do histórico em CSV (abre no Excel)
 - Tema claro e escuro, layout responsivo para celular
 
-## 🧠 Como o cálculo funciona
+## Como o cálculo funciona
 
 A calculadora **não usa `eval()`**, que seria inseguro e pouco controlável. Ela tem um interpretador próprio, em três etapas:
 
@@ -30,7 +30,7 @@ A calculadora **não usa `eval()`**, que seria inseguro e pouco controlável. El
 
 Também corrige a imprecisão de ponto flutuante do JavaScript (`0,1 + 0,2` dá `0,3`, e não `0,30000000000000004`).
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML5 (`<dialog>`, acessibilidade com `aria-*`)
 - CSS3 (variáveis para tema, Grid, layout responsivo)
@@ -38,7 +38,7 @@ Também corrige a imprecisão de ponto flutuante do JavaScript (`0,1 + 0,2` dá 
 - localStorage para guardar o histórico
 - Node.js test runner e GitHub Actions para os testes automatizados
 
-## 📁 Estrutura
+## Estrutura
 
 ```
 index.html                  → estrutura da página
@@ -58,7 +58,7 @@ python -m http.server 8000
 # depois acesse http://localhost:8000
 ```
 
-## 🧪 Testes
+## Testes
 
 ```bash
 npm test
@@ -66,7 +66,7 @@ npm test
 
 São 11 testes que cobrem as operações, a precedência, os erros, a formatação e o histórico por usuário.
 
-## 👤 Autor
+## Autor
 
 **Isaac Raphael Oliveira Andrade**
 Estudante de Análise e Desenvolvimento de Sistemas
